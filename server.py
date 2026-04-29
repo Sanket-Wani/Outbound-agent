@@ -275,6 +275,7 @@ async def api_dispatch_call(req: CallRequest):
     effective_voice  = None
     effective_model  = None
     effective_tools  = None
+    effective_language = None
 
     if req.agent_profile_id:
         profile = await get_agent_profile(req.agent_profile_id)
