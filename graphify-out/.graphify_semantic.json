@@ -1,0 +1,3193 @@
+{
+  "nodes": [
+    {
+      "id": "agent_py",
+      "label": "agent.py",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agent_certifi_ssl",
+      "label": "_certifi_ssl()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "agent_log",
+      "label": "_log()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L40"
+    },
+    {
+      "id": "agent_load_db_settings_to_env",
+      "label": "load_db_settings_to_env()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "agent_build_session",
+      "label": "_build_session()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L91"
+    },
+    {
+      "id": "agent_outboundassistant",
+      "label": "OutboundAssistant",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L136"
+    },
+    {
+      "id": "agent",
+      "label": "Agent",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "agent_outboundassistant_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L137"
+    },
+    {
+      "id": "agent_entrypoint",
+      "label": "entrypoint()",
+      "file_type": "code",
+      "source_file": "agent.py",
+      "source_location": "L140"
+    },
+    {
+      "id": "agent_rationale_50",
+      "label": "Load mock DB settings into os.environ before worker starts.",
+      "file_type": "rationale",
+      "source_file": "agent.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "c_users_sanke_downloads_outbound_agent_prompts_py",
+      "label": "prompts.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "prompts_build_prompt",
+      "label": "build_prompt()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
+      "source_location": "L71"
+    },
+    {
+      "id": "prompts_rationale_77",
+      "label": "Interpolate lead/business details into the prompt template.",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
+      "source_location": "L77"
+    },
+    {
+      "id": "server_py",
+      "label": "server.py",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "server_certifi_ssl",
+      "label": "_certifi_ssl()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "server_startup",
+      "label": "_startup()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L61"
+    },
+    {
+      "id": "server_shutdown",
+      "label": "_shutdown()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L67"
+    },
+    {
+      "id": "server_eff",
+      "label": "eff()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L71"
+    },
+    {
+      "id": "server_callrequest",
+      "label": "CallRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L77"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "server_agentprofilerequest",
+      "label": "AgentProfileRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L85"
+    },
+    {
+      "id": "server_promptrequest",
+      "label": "PromptRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L93"
+    },
+    {
+      "id": "server_settingsrequest",
+      "label": "SettingsRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L96"
+    },
+    {
+      "id": "server_notesrequest",
+      "label": "NotesRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L99"
+    },
+    {
+      "id": "server_campaignrequest",
+      "label": "CampaignRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L102"
+    },
+    {
+      "id": "server_statusrequest",
+      "label": "StatusRequest",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L111"
+    },
+    {
+      "id": "server_serve_dashboard",
+      "label": "serve_dashboard()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L117"
+    },
+    {
+      "id": "server_api_dispatch_call",
+      "label": "api_dispatch_call()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L126"
+    },
+    {
+      "id": "server_api_get_calls",
+      "label": "api_get_calls()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L191"
+    },
+    {
+      "id": "server_api_update_notes",
+      "label": "api_update_notes()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L195"
+    },
+    {
+      "id": "server_api_get_stats",
+      "label": "api_get_stats()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L204"
+    },
+    {
+      "id": "server_api_get_appointments",
+      "label": "api_get_appointments()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L210"
+    },
+    {
+      "id": "server_api_cancel_appointment",
+      "label": "api_cancel_appointment()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L214"
+    },
+    {
+      "id": "server_api_get_prompt",
+      "label": "api_get_prompt()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L223"
+    },
+    {
+      "id": "server_api_save_prompt",
+      "label": "api_save_prompt()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L228"
+    },
+    {
+      "id": "server_api_reset_prompt",
+      "label": "api_reset_prompt()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L233"
+    },
+    {
+      "id": "server_api_get_settings",
+      "label": "api_get_settings()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L240"
+    },
+    {
+      "id": "server_api_save_settings",
+      "label": "api_save_settings()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L244"
+    },
+    {
+      "id": "server_api_setup_trunk",
+      "label": "api_setup_trunk()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L254"
+    },
+    {
+      "id": "server_api_get_logs",
+      "label": "api_get_logs()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L296"
+    },
+    {
+      "id": "server_api_clear_logs",
+      "label": "api_clear_logs()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L300"
+    },
+    {
+      "id": "server_api_get_contacts",
+      "label": "api_get_contacts()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L307"
+    },
+    {
+      "id": "server_api_get_contact_calls",
+      "label": "api_get_contact_calls()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L311"
+    },
+    {
+      "id": "server_api_list_agent_profiles",
+      "label": "api_list_agent_profiles()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L317"
+    },
+    {
+      "id": "server_api_create_agent_profile",
+      "label": "api_create_agent_profile()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L324"
+    },
+    {
+      "id": "server_api_get_agent_profile",
+      "label": "api_get_agent_profile()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L335"
+    },
+    {
+      "id": "server_api_update_agent_profile",
+      "label": "api_update_agent_profile()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L342"
+    },
+    {
+      "id": "server_api_delete_agent_profile",
+      "label": "api_delete_agent_profile()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L353"
+    },
+    {
+      "id": "server_api_set_default_profile",
+      "label": "api_set_default_profile()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L360"
+    },
+    {
+      "id": "server_reschedule_all_campaigns",
+      "label": "_reschedule_all_campaigns()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L369"
+    },
+    {
+      "id": "server_schedule_campaign",
+      "label": "_schedule_campaign()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L380"
+    },
+    {
+      "id": "server_api_create_campaign",
+      "label": "api_create_campaign()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L398"
+    },
+    {
+      "id": "server_api_list_campaigns",
+      "label": "api_list_campaigns()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L420"
+    },
+    {
+      "id": "server_api_delete_campaign",
+      "label": "api_delete_campaign()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L424"
+    },
+    {
+      "id": "server_api_run_campaign_now",
+      "label": "api_run_campaign_now()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L434"
+    },
+    {
+      "id": "server_api_update_campaign_status",
+      "label": "api_update_campaign_status()",
+      "file_type": "code",
+      "source_file": "server.py",
+      "source_location": "L442"
+    },
+    {
+      "id": "server_rationale_1",
+      "label": "FastAPI backend for the OutboundAI dashboard.",
+      "file_type": "rationale",
+      "source_file": "server.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "core_db_client_py",
+      "label": "db_client.py",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_client_databaseclient",
+      "label": "DatabaseClient",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L5"
+    },
+    {
+      "id": "db_client_databaseclient_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "db_client_databaseclient_connect",
+      "label": ".connect()",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "db_client_databaseclient_disconnect",
+      "label": ".disconnect()",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "db_client_databaseclient_is_connected",
+      "label": ".is_connected()",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L28"
+    },
+    {
+      "id": "db_client_get_db",
+      "label": "get_db()",
+      "file_type": "code",
+      "source_file": "core\\db_client.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "db_client_rationale_6",
+      "label": "Mock Database Client for development.     Replace with actual Supabase/PostgreSQ",
+      "file_type": "rationale",
+      "source_file": "core\\db_client.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "services_agent_profile_service_py",
+      "label": "agent_profile_service.py",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "agent_profile_service_get_all_agent_profiles",
+      "label": "get_all_agent_profiles()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "agent_profile_service_get_agent_profile",
+      "label": "get_agent_profile()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "agent_profile_service_create_agent_profile",
+      "label": "create_agent_profile()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "agent_profile_service_update_agent_profile",
+      "label": "update_agent_profile()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "agent_profile_service_delete_agent_profile",
+      "label": "delete_agent_profile()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L43"
+    },
+    {
+      "id": "agent_profile_service_set_default_agent_profile",
+      "label": "set_default_agent_profile()",
+      "file_type": "code",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "services_appointment_service_py",
+      "label": "appointment_service.py",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointment_service_insert_appointment",
+      "label": "insert_appointment()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "appointment_service_check_slot",
+      "label": "check_slot()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "appointment_service_get_next_available",
+      "label": "get_next_available()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "appointment_service_get_all_appointments",
+      "label": "get_all_appointments()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L37"
+    },
+    {
+      "id": "appointment_service_cancel_appointment",
+      "label": "cancel_appointment()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L44"
+    },
+    {
+      "id": "appointment_service_get_appointments_by_phone",
+      "label": "get_appointments_by_phone()",
+      "file_type": "code",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L52"
+    },
+    {
+      "id": "appointment_service_rationale_18",
+      "label": "Returns True if slot is available (no existing booking).",
+      "file_type": "rationale",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L18"
+    },
+    {
+      "id": "services_call_service_py",
+      "label": "call_service.py",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "call_service_log_call",
+      "label": "log_call()",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "call_service_get_all_calls",
+      "label": "get_all_calls()",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L23"
+    },
+    {
+      "id": "call_service_get_calls_by_phone",
+      "label": "get_calls_by_phone()",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L29"
+    },
+    {
+      "id": "call_service_update_call_notes",
+      "label": "update_call_notes()",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "call_service_get_stats",
+      "label": "get_stats()",
+      "file_type": "code",
+      "source_file": "services\\call_service.py",
+      "source_location": "L42"
+    },
+    {
+      "id": "services_campaign_service_py",
+      "label": "campaign_service.py",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "campaign_service_create_campaign",
+      "label": "create_campaign()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "campaign_service_get_all_campaigns",
+      "label": "get_all_campaigns()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L32"
+    },
+    {
+      "id": "campaign_service_get_campaign",
+      "label": "get_campaign()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "campaign_service_update_campaign_status",
+      "label": "update_campaign_status()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L43"
+    },
+    {
+      "id": "campaign_service_update_campaign_run_stats",
+      "label": "update_campaign_run_stats()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L51"
+    },
+    {
+      "id": "campaign_service_delete_campaign",
+      "label": "delete_campaign()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L60"
+    },
+    {
+      "id": "campaign_service_run_campaign",
+      "label": "run_campaign()",
+      "file_type": "code",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L70"
+    },
+    {
+      "id": "campaign_service_rationale_71",
+      "label": "Mock implementation of running a campaign.",
+      "file_type": "rationale",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L71"
+    },
+    {
+      "id": "services_crm_service_py",
+      "label": "crm_service.py",
+      "file_type": "code",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "crm_service_get_contacts",
+      "label": "get_contacts()",
+      "file_type": "code",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "crm_service_add_contact_memory",
+      "label": "add_contact_memory()",
+      "file_type": "code",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L23"
+    },
+    {
+      "id": "crm_service_get_contact_memory",
+      "label": "get_contact_memory()",
+      "file_type": "code",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L30"
+    },
+    {
+      "id": "crm_service_compress_contact_memory",
+      "label": "compress_contact_memory()",
+      "file_type": "code",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "services_error_log_service_py",
+      "label": "error_log_service.py",
+      "file_type": "code",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "error_log_service_log_error",
+      "label": "log_error()",
+      "file_type": "code",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "error_log_service_get_errors",
+      "label": "get_errors()",
+      "file_type": "code",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "error_log_service_get_logs",
+      "label": "get_logs()",
+      "file_type": "code",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "error_log_service_clear_errors",
+      "label": "clear_errors()",
+      "file_type": "code",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "services_settings_service_py",
+      "label": "settings_service.py",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "settings_service_default",
+      "label": "_default()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "settings_service_get_all_settings",
+      "label": "get_all_settings()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "settings_service_save_settings",
+      "label": "save_settings()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L63"
+    },
+    {
+      "id": "settings_service_get_setting",
+      "label": "get_setting()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L70"
+    },
+    {
+      "id": "settings_service_set_setting",
+      "label": "set_setting()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L76"
+    },
+    {
+      "id": "settings_service_get_enabled_tools",
+      "label": "get_enabled_tools()",
+      "file_type": "code",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L80"
+    },
+    {
+      "id": "services_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "services\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tools_appointment_tools_py",
+      "label": "appointment_tools.py",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointment_tools_log",
+      "label": "_log()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L19"
+    },
+    {
+      "id": "appointment_tools_appointmenttools",
+      "label": "AppointmentTools",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "appointment_tools_appointmenttools_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L28"
+    },
+    {
+      "id": "appointment_tools_appointmenttools_build_tool_list",
+      "label": ".build_tool_list()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L49"
+    },
+    {
+      "id": "appointment_tools_check_availability",
+      "label": "check_availability()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L53"
+    },
+    {
+      "id": "appointment_tools_book_appointment",
+      "label": "book_appointment()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L63"
+    },
+    {
+      "id": "appointment_tools_end_call",
+      "label": "end_call()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L71"
+    },
+    {
+      "id": "appointment_tools_transfer_to_human",
+      "label": "transfer_to_human()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L88"
+    },
+    {
+      "id": "appointment_tools_send_sms_confirmation",
+      "label": "send_sms_confirmation()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L117"
+    },
+    {
+      "id": "appointment_tools_lookup_contact",
+      "label": "lookup_contact()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L133"
+    },
+    {
+      "id": "appointment_tools_remember_details",
+      "label": "remember_details()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L159"
+    },
+    {
+      "id": "appointment_tools_appointmenttools_compress_memories",
+      "label": "._compress_memories()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L171"
+    },
+    {
+      "id": "appointment_tools_book_calcom",
+      "label": "book_calcom()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L192"
+    },
+    {
+      "id": "appointment_tools_cancel_calcom",
+      "label": "cancel_calcom()",
+      "file_type": "code",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L220"
+    },
+    {
+      "id": "appointment_tools_rationale_26",
+      "label": "All function tools available to the appointment-booking agent.",
+      "file_type": "rationale",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L26"
+    },
+    {
+      "id": "tools_registry_py",
+      "label": "registry.py",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "registry_toolregistry",
+      "label": "ToolRegistry",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "registry_toolregistry_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "registry_toolregistry_register",
+      "label": ".register()",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "registry_toolregistry_get_tool",
+      "label": ".get_tool()",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "registry_toolregistry_build_tool_list",
+      "label": ".build_tool_list()",
+      "file_type": "code",
+      "source_file": "tools\\registry.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "registry_rationale_2",
+      "label": "Manages all available tools for the agent.     Provides methods to register tool",
+      "file_type": "rationale",
+      "source_file": "tools\\registry.py",
+      "source_location": "L2"
+    },
+    {
+      "id": "registry_rationale_17",
+      "label": "Return tool methods filtered by the enabled list. Empty list = all enabled.",
+      "file_type": "rationale",
+      "source_file": "tools\\registry.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "tools_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tools\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "requirements_livekit_agents",
+      "label": "LiveKit Agents",
+      "file_type": "document",
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "requirements_fastapi",
+      "label": "FastAPI",
+      "file_type": "document",
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "requirements_supabase",
+      "label": "Supabase",
+      "file_type": "document",
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_dashboard_ui",
+      "label": "Dashboard UI",
+      "file_type": "document",
+      "source_file": "ui/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_chartjs",
+      "label": "Chart.js",
+      "file_type": "document",
+      "source_file": "ui/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "agent_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "ssl",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "certifi",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "dotenv",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_certifi_ssl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit_agents",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit_agents",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit_plugins",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "services_error_log_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "services_settings_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "prompts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "tools_appointment_tools",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_load_db_settings_to_env",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit_plugins",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "livekit_plugins",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_build_session",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_outboundassistant",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_outboundassistant",
+      "target": "agent",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_outboundassistant",
+      "target": "agent_outboundassistant_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_py",
+      "target": "agent_entrypoint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_entrypoint",
+      "target": "agent_log",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_entrypoint",
+      "target": "agent_build_session",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L218",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_entrypoint",
+      "target": "agent_outboundassistant",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "agent_rationale_50",
+      "target": "agent_load_db_settings_to_env",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "agent.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "c_users_sanke_downloads_outbound_agent_prompts_py",
+      "target": "prompts_build_prompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "prompts_rationale_77",
+      "target": "prompts_build_prompt",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "random",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "ssl",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "certifi",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "aiohttp",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "dotenv",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_certifi_ssl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_appointment_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_call_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_campaign_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_crm_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_error_log_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_settings_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "services_agent_profile_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "prompts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "apscheduler_schedulers_asyncio",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "apscheduler_triggers_cron",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_startup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_shutdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_eff",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_callrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "server_callrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_agentprofilerequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "server_agentprofilerequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_promptrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "server_promptrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_settingsrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "server_settingsrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_notesrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "server_notesrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_campaignrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "server_campaignrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_statusrequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "server_statusrequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_serve_dashboard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_dispatch_call",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_calls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_update_notes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L204",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_appointments",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L210",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_cancel_appointment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L214",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_prompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L223",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_save_prompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_reset_prompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L240",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_save_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_setup_trunk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L254",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_logs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L296",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_clear_logs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L300",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_contacts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L307",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_contact_calls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L311",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_list_agent_profiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L317",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_create_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L324",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_get_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L335",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_update_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L342",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_delete_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L353",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_set_default_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L360",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_reschedule_all_campaigns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L369",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_schedule_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L380",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_create_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L398",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_list_campaigns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L420",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_delete_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L424",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_run_campaign_now",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L434",
+      "weight": 1.0
+    },
+    {
+      "source": "server_py",
+      "target": "server_api_update_campaign_status",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L442",
+      "weight": 1.0
+    },
+    {
+      "source": "server_startup",
+      "target": "server_reschedule_all_campaigns",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "server_api_dispatch_call",
+      "target": "server_eff",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "server_api_setup_trunk",
+      "target": "server_eff",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L255",
+      "weight": 1.0
+    },
+    {
+      "source": "server_reschedule_all_campaigns",
+      "target": "server_schedule_campaign",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L376",
+      "weight": 1.0
+    },
+    {
+      "source": "server_api_create_campaign",
+      "target": "server_schedule_campaign",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L415",
+      "weight": 1.0
+    },
+    {
+      "source": "server_api_update_campaign_status",
+      "target": "server_schedule_campaign",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L454",
+      "weight": 1.0
+    },
+    {
+      "source": "server_rationale_1",
+      "target": "server_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "server.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "core_db_client_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "core_db_client_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "core_db_client_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "core_db_client_py",
+      "target": "db_client_databaseclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_databaseclient",
+      "target": "db_client_databaseclient_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_databaseclient",
+      "target": "db_client_databaseclient_connect",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_databaseclient",
+      "target": "db_client_databaseclient_disconnect",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_databaseclient",
+      "target": "db_client_databaseclient_is_connected",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "core_db_client_py",
+      "target": "db_client_get_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_get_db",
+      "target": "db_client_databaseclient",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "db_client_rationale_6",
+      "target": "db_client_databaseclient",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "core\\db_client.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_get_all_agent_profiles",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_get_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_create_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_update_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_delete_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "services_agent_profile_service_py",
+      "target": "agent_profile_service_set_default_agent_profile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\agent_profile_service.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_insert_appointment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_check_slot",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_get_next_available",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_get_all_appointments",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_cancel_appointment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "services_appointment_service_py",
+      "target": "appointment_service_get_appointments_by_phone",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_service_get_next_available",
+      "target": "appointment_service_check_slot",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_service_rationale_18",
+      "target": "appointment_service_check_slot",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\appointment_service.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "collections",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "call_service_log_call",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "call_service_get_all_calls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "call_service_get_calls_by_phone",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "call_service_update_call_notes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_call_service_py",
+      "target": "call_service_get_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\call_service.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_create_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_get_all_campaigns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_get_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_update_campaign_status",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_update_campaign_run_stats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_delete_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "services_campaign_service_py",
+      "target": "campaign_service_run_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "campaign_service_run_campaign",
+      "target": "campaign_service_get_campaign",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "campaign_service_run_campaign",
+      "target": "campaign_service_update_campaign_run_stats",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "campaign_service_rationale_71",
+      "target": "campaign_service_run_campaign",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\campaign_service.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "crm_service_get_contacts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "crm_service_add_contact_memory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "crm_service_get_contact_memory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "services_crm_service_py",
+      "target": "crm_service_compress_contact_memory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\crm_service.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "uuid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "error_log_service_log_error",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "error_log_service_get_errors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "error_log_service_get_logs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_error_log_service_py",
+      "target": "error_log_service_clear_errors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\error_log_service.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "core_db_client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_get_all_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_save_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_get_setting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_set_setting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "services_settings_service_py",
+      "target": "settings_service_get_enabled_tools",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "settings_service_get_all_settings",
+      "target": "settings_service_default",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "settings_service_get_setting",
+      "target": "settings_service_default",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "settings_service_get_enabled_tools",
+      "target": "settings_service_get_setting",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "services\\settings_service.py",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "asyncio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "time",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "livekit",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "livekit_agents",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "services_appointment_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "services_call_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "services_error_log_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "services_crm_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "services_appointment_service",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "tools_registry",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_appointmenttools",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_tools_appointmenttools",
+      "target": "appointment_tools_appointmenttools_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_tools_appointmenttools",
+      "target": "appointment_tools_appointmenttools_build_tool_list",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_check_availability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_book_appointment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_end_call",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_transfer_to_human",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_send_sms_confirmation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_lookup_contact",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_remember_details",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L159",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_tools_appointmenttools",
+      "target": "appointment_tools_appointmenttools_compress_memories",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_book_calcom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L192",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_appointment_tools_py",
+      "target": "appointment_tools_cancel_calcom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L220",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_tools_remember_details",
+      "target": "appointment_tools_appointmenttools_compress_memories",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L166",
+      "weight": 1.0
+    },
+    {
+      "source": "appointment_tools_rationale_26",
+      "target": "appointment_tools_appointmenttools",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\appointment_tools.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "tools_registry_py",
+      "target": "registry_toolregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_toolregistry",
+      "target": "registry_toolregistry_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_toolregistry",
+      "target": "registry_toolregistry_register",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_toolregistry",
+      "target": "registry_toolregistry_get_tool",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_toolregistry",
+      "target": "registry_toolregistry_build_tool_list",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_rationale_2",
+      "target": "registry_toolregistry",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "registry_rationale_17",
+      "target": "registry_toolregistry_build_tool_list",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tools\\registry.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "server_app",
+      "target": "requirements_fastapi",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "agent_worker",
+      "target": "requirements_livekit_agents",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "requirements.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "index_dashboard_ui",
+      "target": "index_chartjs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "ui/index.html",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
