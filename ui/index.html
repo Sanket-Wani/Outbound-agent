@@ -227,11 +227,22 @@ tr:hover td { background: rgba(255,255,255,0.02); }
             <label>Business Name</label>
             <input type="text" id="c-biz" required placeholder="Smile Clinic">
           </div>
-          <div class="form-group">
-            <label>Agent Profile</label>
-            <select id="c-profile">
-              <option value="">(Use Global Defaults)</option>
-            </select>
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label>Agent Profile</label>
+              <select id="c-profile">
+                <option value="">(Use Global Defaults)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Initiation Language</label>
+              <select id="c-language">
+                <option value="">(Profile Default)</option>
+                <option value="hinglish" selected>Hinglish (Hindi + English)</option>
+                <option value="english">Pure English</option>
+                <option value="hindi">Pure Hindi</option>
+              </select>
+            </div>
           </div>
           <label class="checkbox mb-4">
             <input type="checkbox" id="c-custom-check" onchange="$('c-custom-wrap').classList.toggle('hidden', !this.checked)">
@@ -377,15 +388,14 @@ tr:hover td { background: rgba(255,255,255,0.02); }
                   <option value="gemini-2.5-flash-native-audio-preview-12-2025">Gemini 2.5 Native Audio</option>
                 </select>
               </div>
-              <div class="form-group">
-                <label>Initiation Language</label>
-                <select id="ap-language">
-                  <option value="Hinglish" selected>Hinglish (Default)</option>
-                  <option value="Hindi">Hindi</option>
-                  <option value="English">English</option>
-                  <option value="Marathi">Marathi</option>
-                </select>
-              </div>
+            </div>
+            <div class="form-group">
+              <label>Initiation Language</label>
+              <select id="ap-language">
+                <option value="hinglish" selected>Hinglish (Natural Mix of Hindi & English)</option>
+                <option value="english">English (Strictly Professional)</option>
+                <option value="hindi">Hindi (Pure Native)</option>
+              </select>
             </div>
             <div class="form-group">
               <label>Enabled Tools (JSON Array)</label>
@@ -658,14 +668,8 @@ const apiPost = (path, body) => fetch(path, {method:'POST', headers:{'Content-Ty
   if (!r.ok) throw new Error((await r.json()).detail || `HTTP ${r.status}`);
   return r.json();
 });
-const apiDel = path => fetch(path, {method:'DELETE'}).then(async r => {
-  if (!r.ok) throw new Error((await r.json()).detail || `HTTP ${r.status}`);
-  return r.json();
-});
-const apiPut = (path, body) => fetch(path, {method:'PUT', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)}).then(async r => {
-  if (!r.ok) throw new Error((await r.json()).detail || `HTTP ${r.status}`);
-  return r.json();
-});
+const apiDel = path => fetch(path, {method:'DELETE'}).then(r => r.json());
+const apiPatch = (path, body) => fetch(path, {method:'PATCH', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)}).then(r => r.json());
 
 function toast(msg, type='ok') {
   const t = document.createElement('div');
@@ -778,12 +782,13 @@ async function dispatchSingleCall() {
       lead_name: $('c-name').value,
       business_name: $('c-biz').value,
       service_type: $('c-service').value,
-      agent_profile_id: $('c-profile').value || null
+      agent_profile_id: $('c-profile').value || null,
+      language: $('c-language').value || null
     };
     if ($('c-custom-check').checked) body.system_prompt = $('c-custom-prompt').value;
     
     await apiPost('/api/call', body);
-    toast('Call dispatched! Priya is dialing now...');
+    toast('Call dispatched successfully!');
   } catch (e) {
     toast(e.message, 'error');
   }
@@ -942,15 +947,12 @@ async function loadAgentProfiles() {
 window.editAgent = async (id) => {
   const p = await api(`/api/agent-profiles/${id}`);
   $('ap-id').value = p.id; $('ap-name').value = p.name; $('ap-voice').value = p.voice;
-  $('ap-model').value = p.model; $('ap-language').value = p.language || 'Hinglish';
-  $('ap-tools').value = p.enabled_tools;
+  $('ap-model').value = p.model; $('ap-tools').value = p.enabled_tools;
+  $('ap-language').value = p.language || 'hinglish';
   $('ap-prompt').value = p.system_prompt || ''; $('ap-default').checked = !!p.is_default;
 };
 
-window.resetAgentForm = () => { 
-  $('ap-id').value=''; $('ap-name').value=''; $('ap-prompt').value=''; 
-  $('ap-language').value='Hinglish'; $('ap-default').checked=false; 
-};
+window.resetAgentForm = () => { $('ap-id').value=''; $('ap-name').value=''; $('ap-language').value='hinglish'; $('ap-prompt').value=''; $('ap-default').checked=false; };
 
 async function saveAgentProfile() {
   const id = $('ap-id').value;
@@ -960,7 +962,7 @@ async function saveAgentProfile() {
     enabled_tools: $('ap-tools').value, system_prompt: $('ap-prompt').value, is_default: $('ap-default').checked
   };
   try {
-    if(id) await apiPut(`/api/agent-profiles/${id}`, body);
+    if(id) await apiPatch(`/api/agent-profiles/${id}`, body);
     else await apiPost('/api/agent-profiles', body);
     toast('Profile saved');
     resetAgentForm();

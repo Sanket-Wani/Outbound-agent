@@ -146,6 +146,7 @@ class CallRequest(BaseModel):
     service_type: str = "our service"
     system_prompt: Optional[str] = None
     agent_profile_id: Optional[str] = None
+    language: Optional[str] = "hinglish"
     idempotency_key: Optional[str] = None  # caller-supplied; generated if absent
 
 class AgentProfileRequest(BaseModel):
@@ -153,8 +154,8 @@ class AgentProfileRequest(BaseModel):
     voice: str = "Aoede"
     model: str = "gemini-3.1-flash-live-preview"
     system_prompt: Optional[str] = None
-    language: str = "Hinglish"
     enabled_tools: str = "[]"
+    language: str = "hinglish"
     is_default: bool = False
 
 class PromptRequest(BaseModel):
@@ -275,7 +276,7 @@ async def api_dispatch_call(req: CallRequest):
     effective_voice  = None
     effective_model  = None
     effective_tools  = None
-    effective_language = None
+    effective_lang   = req.language or "hinglish"
 
     if req.agent_profile_id:
         profile = await get_agent_profile(req.agent_profile_id)
@@ -284,8 +285,9 @@ async def api_dispatch_call(req: CallRequest):
                 effective_prompt = profile["system_prompt"]
             effective_voice = profile.get("voice")
             effective_model = profile.get("model")
-            effective_language = profile.get("language", "Hinglish")
             effective_tools = profile.get("enabled_tools")
+            if not req.language: # Prefer explicit request param, then profile
+                effective_lang = profile.get("language", effective_lang)
 
     if not effective_prompt:
         effective_prompt = await get_setting("system_prompt", "") or None
@@ -297,10 +299,10 @@ async def api_dispatch_call(req: CallRequest):
         "business_name": req.business_name,
         "service_type": req.service_type,
         "system_prompt": effective_prompt,
+        "language": effective_lang,
     }
     if effective_voice: metadata["voice_override"] = effective_voice
     if effective_model: metadata["model_override"] = effective_model
-    if effective_language: metadata["language_override"] = effective_language
     if effective_tools: metadata["tools_override"] = effective_tools
 
     try:
@@ -471,8 +473,8 @@ async def api_create_agent_profile(req: AgentProfileRequest):
     try:
         profile_id = await create_agent_profile(
             name=req.name, voice=req.voice, model=req.model,
-            system_prompt=req.system_prompt, language=req.language,
-            enabled_tools=req.enabled_tools, is_default=req.is_default,
+            system_prompt=req.system_prompt, enabled_tools=req.enabled_tools, 
+            is_default=req.is_default, language=req.language,
         )
         return {"status": "created", "id": profile_id}
     except Exception as exc:
@@ -489,8 +491,8 @@ async def api_get_agent_profile(profile_id: str):
 async def api_update_agent_profile(profile_id: str, req: AgentProfileRequest):
     ok = await update_agent_profile(profile_id, {
         "name": req.name, "voice": req.voice, "model": req.model,
-        "system_prompt": req.system_prompt, "language": req.language,
-        "enabled_tools": req.enabled_tools,
+        "system_prompt": req.system_prompt, "enabled_tools": req.enabled_tools,
+        "language": req.language,
         "is_default": 1 if req.is_default else 0,
     })
     if not ok:

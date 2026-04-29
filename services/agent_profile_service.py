@@ -18,8 +18,8 @@ async def get_agent_profile(profile_id: str) -> Optional[dict]:
 
 async def create_agent_profile(
     name: str, voice: str = "Aoede", model: str = "gemini-3.1-flash-live-preview",
-    system_prompt: Optional[str] = None, language: str = "Hinglish",
-    enabled_tools: str = "[]", is_default: bool = False,
+    system_prompt: Optional[str] = None, enabled_tools: str = "[]", is_default: bool = False,
+    language: str = "hinglish",
 ) -> str:
     profile_id = str(uuid.uuid4())
     db = get_db()
@@ -32,8 +32,8 @@ async def create_agent_profile(
                 
         await db.async_insert("agent_profiles", {
             "id": profile_id, "name": name, "voice": voice, "model": model,
-            "system_prompt": system_prompt, "language": language,
-            "enabled_tools": enabled_tools,
+            "system_prompt": system_prompt, "enabled_tools": enabled_tools,
+            "language": language,
             "is_default": 1 if is_default else 0, "created_at": datetime.now().isoformat(),
         })
     return profile_id
@@ -44,6 +44,7 @@ async def update_agent_profile(profile_id: str, updates: dict) -> bool:
         profiles = await db.async_get_list("agent_profiles")
         for profile in profiles:
             if profile["id"] == profile_id:
+                # Ensure language is handled if present in updates
                 await db.async_update("agent_profiles", "id", profile_id, updates)
                 return True
     return False

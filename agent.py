@@ -91,9 +91,9 @@ except ImportError:
 
 # ── Session factory ──────────────────────────────────────────────────────────
 
-def _build_session(tools: list, system_prompt: str, model: Optional[str] = None, voice: Optional[str] = None, language: Optional[str] = None) -> AgentSession:
-    gemini_model = model or os.getenv("GEMINI_MODEL", "gemini-3.1-flash-live-preview")
-    gemini_voice = voice or os.getenv("GEMINI_TTS_VOICE", "Aoede")
+def _build_session(tools: list, system_prompt: str) -> AgentSession:
+    gemini_model = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-live-preview")
+    gemini_voice = os.getenv("GEMINI_TTS_VOICE", "Aoede")
     use_realtime = os.getenv("USE_GEMINI_REALTIME", "true").lower() != "false"
 
     RealtimeClass = _google_realtime or (_google_beta_realtime if use_realtime else None)
@@ -120,15 +120,7 @@ def _build_session(tools: list, system_prompt: str, model: Optional[str] = None,
             _session_resumption_cfg = None
             _ctx_compression_cfg = None
 
-        # Map user-friendly language to BCP-47 for SpeechConfig if needed
-        lang_map = {"Hinglish": "hi-IN", "Hindi": "hi-IN", "English": "en-US", "Marathi": "mr-IN"}
-        gemini_language = lang_map.get(language, "hi-IN")
-
         realtime_kwargs: dict = dict(model=gemini_model, voice=gemini_voice, instructions=system_prompt)
-        
-        # We also pass 'language' which many RealtimeModel implementations use for STT/TTS hints
-        if language:
-             realtime_kwargs["language"] = gemini_language
         if _realtime_input_cfg is not None:
             realtime_kwargs["realtime_input_config"]      = _realtime_input_cfg
             realtime_kwargs["session_resumption"]         = _session_resumption_cfg
@@ -160,6 +152,8 @@ async def entrypoint(ctx: agents.JobContext) -> None:
     model_override: Optional[str] = None
     tools_override: Optional[str] = None
 
+    language = "hinglish"
+
     if ctx.job.metadata:
         try:
             data = json.loads(ctx.job.metadata)
@@ -170,16 +164,16 @@ async def entrypoint(ctx: agents.JobContext) -> None:
             custom_prompt  = data.get("system_prompt")
             voice_override = data.get("voice_override")
             model_override = data.get("model_override")
-            language_override = data.get("language_override")
             tools_override = data.get("tools_override")
+            language       = data.get("language", language)
         except (json.JSONDecodeError, AttributeError):
             await _log("warning", "Invalid JSON in job metadata")
 
-    await _log("info", f"Call job received — phone={phone_number} lead={lead_name} biz={business_name}")
+    await _log("info", f"Call job received — phone={phone_number} lead={lead_name} biz={business_name} lang={language}")
 
     system_prompt = build_prompt(lead_name=lead_name, business_name=business_name,
                                   service_type=service_type, custom_prompt=custom_prompt,
-                                  language=language_override or "Hinglish")
+                                  language=language)
     tool_ctx = AppointmentTools(ctx, phone_number, lead_name)
 
     if voice_override:
@@ -224,11 +218,11 @@ async def entrypoint(ctx: agents.JobContext) -> None:
         await _log("info", f"Call ANSWERED — {phone_number} picked up, starting AI session now")
 
     # ── Build and start Gemini Live ──────────────────────────────────────────
-    gemini_model = model_override or os.getenv("GEMINI_MODEL", "gemini-3.1-flash-live-preview")
-    await _log("info", f"Building AI session — model={gemini_model} voice={voice_override or 'default'}")
+    gemini_model = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-live-preview")
+    await _log("info", f"Building AI session — model={gemini_model}")
     active_tools = tool_ctx.build_tool_list(enabled_tools)
     await _log("info", f"Tools loaded: {[t.__name__ for t in active_tools]}")
-    session = _build_session(tools=active_tools, system_prompt=system_prompt, model=model_override, voice=voice_override, language=language_override)
+    session = _build_session(tools=active_tools, system_prompt=system_prompt)
 
     if _HAS_ROOM_OPTIONS:
         from livekit.agents import RoomOptions as _RO

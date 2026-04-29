@@ -98,18 +98,18 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\agent.py",
       "source_location": "L51",
-      "id": "agent_rationale_51",
       "community": 4,
-      "norm_label": "load db settings into os.environ before worker starts."
+      "norm_label": "load db settings into os.environ before worker starts.",
+      "id": "agent_rationale_51"
     },
     {
       "label": "Run once per worker process before any jobs are dispatched.",
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\agent.py",
       "source_location": "L321",
-      "id": "agent_rationale_321",
       "community": 4,
-      "norm_label": "run once per worker process before any jobs are dispatched."
+      "norm_label": "run once per worker process before any jobs are dispatched.",
+      "id": "agent_rationale_321"
     },
     {
       "label": "debug_settings.py",
@@ -188,9 +188,9 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\prompts.py",
       "source_location": "L86",
-      "id": "prompts_rationale_86",
       "community": 4,
-      "norm_label": "interpolate lead/business details into the prompt template."
+      "norm_label": "interpolate lead/business details into the prompt template.",
+      "id": "prompts_rationale_86"
     },
     {
       "label": "server.py",
@@ -674,18 +674,18 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\server.py",
       "source_location": "L662",
-      "id": "server_rationale_662",
       "community": 1,
-      "norm_label": "list background jobs. query params: status, job_type, limit."
+      "norm_label": "list background jobs. query params: status, job_type, limit.",
+      "id": "server_rationale_662"
     },
     {
       "label": "Get a single job by ID.",
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\server.py",
       "source_location": "L671",
-      "id": "server_rationale_671",
       "community": 1,
-      "norm_label": "get a single job by id."
+      "norm_label": "get a single job by id.",
+      "id": "server_rationale_671"
     },
     {
       "label": "sync_settings.py",
@@ -710,9 +710,9 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\sync_settings.py",
       "source_location": "L1",
-      "id": "sync_settings_rationale_1",
       "community": 4,
-      "norm_label": "sync .env credentials into supabase settings table. run once: python sync_settin"
+      "norm_label": "sync .env credentials into supabase settings table. run once: python sync_settin",
+      "id": "sync_settings_rationale_1"
     },
     {
       "label": "test_call.py",
@@ -800,9 +800,9 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\test_production_load.py",
       "source_location": "L1",
-      "id": "test_production_load_rationale_1",
       "community": 10,
-      "norm_label": "outboundai \u2014 real-world multi-worker validation script runs against live server"
+      "norm_label": "outboundai \u2014 real-world multi-worker validation script runs against live server",
+      "id": "test_production_load_rationale_1"
     },
     {
       "label": "test_stress.py",
@@ -1205,27 +1205,27 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L55",
-      "id": "infra_factory_rationale_55",
       "community": 0,
-      "norm_label": "quick ping to verify redis is up before committing to the redis backend."
+      "norm_label": "quick ping to verify redis is up before committing to the redis backend.",
+      "id": "infra_factory_rationale_55"
     },
     {
       "label": "Initialise all three backends. Call this once from FastAPI startup.     Must be",
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L68",
-      "id": "infra_factory_rationale_68",
       "community": 0,
-      "norm_label": "initialise all three backends. call this once from fastapi startup.     must be"
+      "norm_label": "initialise all three backends. call this once from fastapi startup.     must be",
+      "id": "infra_factory_rationale_68"
     },
     {
       "label": "Close all backend connections. Call from FastAPI shutdown.",
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L98",
-      "id": "infra_factory_rationale_98",
       "community": 0,
-      "norm_label": "close all backend connections. call from fastapi shutdown."
+      "norm_label": "close all backend connections. call from fastapi shutdown.",
+      "id": "infra_factory_rationale_98"
     },
     {
       "label": "interfaces.py",
@@ -1934,9 +1934,9 @@
       "file_type": "rationale",
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\job_manager.py",
       "source_location": "L315",
-      "id": "job_manager_rationale_315",
       "community": 0,
-      "norm_label": "async-native job listing. use this from async fastapi route handlers."
+      "norm_label": "async-native job listing. use this from async fastapi route handlers.",
+      "id": "job_manager_rationale_315"
     },
     {
       "label": "logger.py",
@@ -4707,9 +4707,9 @@
       "weight": 0.8,
       "_src": "agent_rationale_51",
       "_tgt": "appointment_tools_appointmenttools",
+      "confidence_score": 0.5,
       "source": "agent_rationale_51",
-      "target": "appointment_tools_appointmenttools",
-      "confidence_score": 0.5
+      "target": "appointment_tools_appointmenttools"
     },
     {
       "relation": "uses",
@@ -4719,9 +4719,9 @@
       "weight": 0.8,
       "_src": "agent_rationale_321",
       "_tgt": "appointment_tools_appointmenttools",
+      "confidence_score": 0.5,
       "source": "agent_rationale_321",
-      "target": "appointment_tools_appointmenttools",
-      "confidence_score": 0.5
+      "target": "appointment_tools_appointmenttools"
     },
     {
       "relation": "contains",
@@ -9411,9 +9411,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "interfaces_lockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "interfaces_lockmanager",
-      "confidence_score": 0.5
+      "target": "interfaces_lockmanager"
     },
     {
       "relation": "uses",
@@ -9423,9 +9423,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "interfaces_idempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "interfaces_idempotencystore",
-      "confidence_score": 0.5
+      "target": "interfaces_idempotencystore"
     },
     {
       "relation": "uses",
@@ -9435,9 +9435,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "interfaces_jobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "interfaces_jobqueue",
-      "confidence_score": 0.5
+      "target": "interfaces_jobqueue"
     },
     {
       "relation": "uses",
@@ -9447,9 +9447,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "redis_backend_redislockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "redis_backend_redislockmanager",
-      "confidence_score": 0.5
+      "target": "redis_backend_redislockmanager"
     },
     {
       "relation": "uses",
@@ -9459,9 +9459,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "redis_backend_redisidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "redis_backend_redisidempotencystore",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisidempotencystore"
     },
     {
       "relation": "uses",
@@ -9471,9 +9471,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "redis_backend_redisjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "redis_backend_redisjobqueue",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisjobqueue"
     },
     {
       "relation": "uses",
@@ -9483,9 +9483,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "local_locallockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "local_locallockmanager",
-      "confidence_score": 0.5
+      "target": "local_locallockmanager"
     },
     {
       "relation": "uses",
@@ -9495,9 +9495,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "local_localidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "local_localidempotencystore",
-      "confidence_score": 0.5
+      "target": "local_localidempotencystore"
     },
     {
       "relation": "uses",
@@ -9507,9 +9507,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_55",
       "_tgt": "local_localjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_55",
-      "target": "local_localjobqueue",
-      "confidence_score": 0.5
+      "target": "local_localjobqueue"
     },
     {
       "relation": "uses",
@@ -9519,9 +9519,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "interfaces_lockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "interfaces_lockmanager",
-      "confidence_score": 0.5
+      "target": "interfaces_lockmanager"
     },
     {
       "relation": "uses",
@@ -9531,9 +9531,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "interfaces_idempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "interfaces_idempotencystore",
-      "confidence_score": 0.5
+      "target": "interfaces_idempotencystore"
     },
     {
       "relation": "uses",
@@ -9543,9 +9543,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "interfaces_jobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "interfaces_jobqueue",
-      "confidence_score": 0.5
+      "target": "interfaces_jobqueue"
     },
     {
       "relation": "uses",
@@ -9555,9 +9555,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "redis_backend_redislockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "redis_backend_redislockmanager",
-      "confidence_score": 0.5
+      "target": "redis_backend_redislockmanager"
     },
     {
       "relation": "uses",
@@ -9567,9 +9567,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "redis_backend_redisidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "redis_backend_redisidempotencystore",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisidempotencystore"
     },
     {
       "relation": "uses",
@@ -9579,9 +9579,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "redis_backend_redisjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "redis_backend_redisjobqueue",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisjobqueue"
     },
     {
       "relation": "uses",
@@ -9591,9 +9591,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "local_locallockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "local_locallockmanager",
-      "confidence_score": 0.5
+      "target": "local_locallockmanager"
     },
     {
       "relation": "uses",
@@ -9603,9 +9603,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "local_localidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "local_localidempotencystore",
-      "confidence_score": 0.5
+      "target": "local_localidempotencystore"
     },
     {
       "relation": "uses",
@@ -9615,9 +9615,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_68",
       "_tgt": "local_localjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_68",
-      "target": "local_localjobqueue",
-      "confidence_score": 0.5
+      "target": "local_localjobqueue"
     },
     {
       "relation": "uses",
@@ -9627,9 +9627,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "interfaces_lockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "interfaces_lockmanager",
-      "confidence_score": 0.5
+      "target": "interfaces_lockmanager"
     },
     {
       "relation": "uses",
@@ -9639,9 +9639,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "interfaces_idempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "interfaces_idempotencystore",
-      "confidence_score": 0.5
+      "target": "interfaces_idempotencystore"
     },
     {
       "relation": "uses",
@@ -9651,9 +9651,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "interfaces_jobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "interfaces_jobqueue",
-      "confidence_score": 0.5
+      "target": "interfaces_jobqueue"
     },
     {
       "relation": "uses",
@@ -9663,9 +9663,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "redis_backend_redislockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "redis_backend_redislockmanager",
-      "confidence_score": 0.5
+      "target": "redis_backend_redislockmanager"
     },
     {
       "relation": "uses",
@@ -9675,9 +9675,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "redis_backend_redisidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "redis_backend_redisidempotencystore",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisidempotencystore"
     },
     {
       "relation": "uses",
@@ -9687,9 +9687,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "redis_backend_redisjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "redis_backend_redisjobqueue",
-      "confidence_score": 0.5
+      "target": "redis_backend_redisjobqueue"
     },
     {
       "relation": "uses",
@@ -9699,9 +9699,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "local_locallockmanager",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "local_locallockmanager",
-      "confidence_score": 0.5
+      "target": "local_locallockmanager"
     },
     {
       "relation": "uses",
@@ -9711,9 +9711,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "local_localidempotencystore",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "local_localidempotencystore",
-      "confidence_score": 0.5
+      "target": "local_localidempotencystore"
     },
     {
       "relation": "uses",
@@ -9723,9 +9723,9 @@
       "weight": 0.8,
       "_src": "infra_factory_rationale_98",
       "_tgt": "local_localjobqueue",
+      "confidence_score": 0.5,
       "source": "infra_factory_rationale_98",
-      "target": "local_localjobqueue",
-      "confidence_score": 0.5
+      "target": "local_localjobqueue"
     },
     {
       "relation": "imports_from",
@@ -10681,11 +10681,11 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\job_manager.py",
       "source_location": "L40",
       "weight": 0.8,
-      "_src": "job_manager_rationale_315",
-      "_tgt": "interfaces_queuefull",
+      "_src": "interfaces_queuefull",
+      "_tgt": "job_manager_rationale_315",
+      "confidence_score": 0.5,
       "source": "interfaces_queuefull",
-      "target": "job_manager_rationale_315",
-      "confidence_score": 0.5
+      "target": "job_manager_rationale_315"
     },
     {
       "relation": "uses",
@@ -11509,8 +11509,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "interfaces_lockmanager",
+      "_src": "interfaces_lockmanager",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "interfaces_lockmanager",
       "target": "infra_factory_rationale_60"
@@ -11521,8 +11521,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "interfaces_lockmanager",
+      "_src": "interfaces_lockmanager",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "interfaces_lockmanager",
       "target": "infra_factory_rationale_73"
@@ -11533,8 +11533,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "interfaces_lockmanager",
+      "_src": "interfaces_lockmanager",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "interfaces_lockmanager",
       "target": "infra_factory_rationale_99"
@@ -11989,8 +11989,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "interfaces_idempotencystore",
+      "_src": "interfaces_idempotencystore",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "interfaces_idempotencystore",
       "target": "infra_factory_rationale_60"
@@ -12001,8 +12001,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "interfaces_idempotencystore",
+      "_src": "interfaces_idempotencystore",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "interfaces_idempotencystore",
       "target": "infra_factory_rationale_73"
@@ -12013,8 +12013,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "interfaces_idempotencystore",
+      "_src": "interfaces_idempotencystore",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "interfaces_idempotencystore",
       "target": "infra_factory_rationale_99"
@@ -12265,11 +12265,11 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\job_manager.py",
       "source_location": "L40",
       "weight": 0.8,
-      "_src": "job_manager_rationale_315",
-      "_tgt": "interfaces_jobqueue",
+      "_src": "interfaces_jobqueue",
+      "_tgt": "job_manager_rationale_315",
+      "confidence_score": 0.5,
       "source": "interfaces_jobqueue",
-      "target": "job_manager_rationale_315",
-      "confidence_score": 0.5
+      "target": "job_manager_rationale_315"
     },
     {
       "relation": "uses",
@@ -12529,8 +12529,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "interfaces_jobqueue",
+      "_src": "interfaces_jobqueue",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "interfaces_jobqueue",
       "target": "infra_factory_rationale_60"
@@ -12541,8 +12541,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "interfaces_jobqueue",
+      "_src": "interfaces_jobqueue",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "interfaces_jobqueue",
       "target": "infra_factory_rationale_73"
@@ -12553,8 +12553,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L36",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "interfaces_jobqueue",
+      "_src": "interfaces_jobqueue",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "interfaces_jobqueue",
       "target": "infra_factory_rationale_99"
@@ -14677,8 +14677,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "local_locallockmanager",
+      "_src": "local_locallockmanager",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "local_locallockmanager",
       "target": "infra_factory_rationale_60"
@@ -14689,8 +14689,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "local_locallockmanager",
+      "_src": "local_locallockmanager",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "local_locallockmanager",
       "target": "infra_factory_rationale_73"
@@ -14701,8 +14701,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "local_locallockmanager",
+      "_src": "local_locallockmanager",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "local_locallockmanager",
       "target": "infra_factory_rationale_99"
@@ -14845,8 +14845,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "local_localidempotencystore",
+      "_src": "local_localidempotencystore",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "local_localidempotencystore",
       "target": "infra_factory_rationale_60"
@@ -14857,8 +14857,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "local_localidempotencystore",
+      "_src": "local_localidempotencystore",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "local_localidempotencystore",
       "target": "infra_factory_rationale_73"
@@ -14869,8 +14869,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "local_localidempotencystore",
+      "_src": "local_localidempotencystore",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "local_localidempotencystore",
       "target": "infra_factory_rationale_99"
@@ -15073,8 +15073,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "local_localjobqueue",
+      "_src": "local_localjobqueue",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "local_localjobqueue",
       "target": "infra_factory_rationale_60"
@@ -15085,8 +15085,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "local_localjobqueue",
+      "_src": "local_localjobqueue",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "local_localjobqueue",
       "target": "infra_factory_rationale_73"
@@ -15097,8 +15097,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L92",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "local_localjobqueue",
+      "_src": "local_localjobqueue",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "local_localjobqueue",
       "target": "infra_factory_rationale_99"
@@ -15337,8 +15337,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "redis_backend_redislockmanager",
+      "_src": "redis_backend_redislockmanager",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "redis_backend_redislockmanager",
       "target": "infra_factory_rationale_60"
@@ -15349,8 +15349,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "redis_backend_redislockmanager",
+      "_src": "redis_backend_redislockmanager",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "redis_backend_redislockmanager",
       "target": "infra_factory_rationale_73"
@@ -15361,8 +15361,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "redis_backend_redislockmanager",
+      "_src": "redis_backend_redislockmanager",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "redis_backend_redislockmanager",
       "target": "infra_factory_rationale_99"
@@ -15481,8 +15481,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "redis_backend_redisidempotencystore",
+      "_src": "redis_backend_redisidempotencystore",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "redis_backend_redisidempotencystore",
       "target": "infra_factory_rationale_60"
@@ -15493,8 +15493,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "redis_backend_redisidempotencystore",
+      "_src": "redis_backend_redisidempotencystore",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "redis_backend_redisidempotencystore",
       "target": "infra_factory_rationale_73"
@@ -15505,8 +15505,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "redis_backend_redisidempotencystore",
+      "_src": "redis_backend_redisidempotencystore",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "redis_backend_redisidempotencystore",
       "target": "infra_factory_rationale_99"
@@ -15757,8 +15757,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_60",
-      "_tgt": "redis_backend_redisjobqueue",
+      "_src": "redis_backend_redisjobqueue",
+      "_tgt": "infra_factory_rationale_60",
       "confidence_score": 0.5,
       "source": "redis_backend_redisjobqueue",
       "target": "infra_factory_rationale_60"
@@ -15769,8 +15769,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_73",
-      "_tgt": "redis_backend_redisjobqueue",
+      "_src": "redis_backend_redisjobqueue",
+      "_tgt": "infra_factory_rationale_73",
       "confidence_score": 0.5,
       "source": "redis_backend_redisjobqueue",
       "target": "infra_factory_rationale_73"
@@ -15781,8 +15781,8 @@
       "source_file": "C:\\Users\\sanke\\Downloads\\outbound agent\\core\\infra_factory.py",
       "source_location": "L81",
       "weight": 0.8,
-      "_src": "infra_factory_rationale_99",
-      "_tgt": "redis_backend_redisjobqueue",
+      "_src": "redis_backend_redisjobqueue",
+      "_tgt": "infra_factory_rationale_99",
       "confidence_score": 0.5,
       "source": "redis_backend_redisjobqueue",
       "target": "infra_factory_rationale_99"
@@ -17053,8 +17053,8 @@
       "source_file": "agent.py",
       "source_location": "L32",
       "weight": 0.8,
-      "_src": "agent_rationale_50",
-      "_tgt": "appointment_tools_appointmenttools",
+      "_src": "appointment_tools_appointmenttools",
+      "_tgt": "agent_rationale_50",
       "confidence_score": 0.5,
       "source": "appointment_tools_appointmenttools",
       "target": "agent_rationale_50"

@@ -80,8 +80,8 @@ CREATE TABLE IF NOT EXISTS agent_profiles (
     name TEXT NOT NULL,
     voice TEXT NOT NULL DEFAULT 'Aoede',
     model TEXT NOT NULL DEFAULT 'gemini-3.1-flash-live-preview',
+    language TEXT NOT NULL DEFAULT 'hinglish',
     system_prompt TEXT,
-    language TEXT DEFAULT 'Hinglish',
     enabled_tools TEXT DEFAULT '[]',
     is_default INTEGER DEFAULT 0,
     created_at TEXT NOT NULL
